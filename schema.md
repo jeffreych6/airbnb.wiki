@@ -42,7 +42,7 @@
 | `id`          | integer   | not null, primary key          |
 | `guest_id`    | integer   | not null, indexed, foreign key |
 | `listing_id`  | integer   | not null, indexed, foreign key |
-| `start_date`  | datetime  | not null                       |
-| `end_date`    | datetime  | not null                       |
+| `rating`      | integer   | not null                       |
+| `review`      | text      | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
