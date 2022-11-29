@@ -24,7 +24,7 @@
 | `updated_at`  | datetime  | not null                       |
 
 ### **`reservations`**
-# ## 
+
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
