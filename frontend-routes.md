@@ -4,3 +4,9 @@
   * `SessionForm`
 * `/signup`
   * `SessionForm`
+* `/listings`
+  * `ListingIndex`
+* `/listing/:id`
+  * `ListingDetail`
+* `/listings/new`
+  * `ListingForm`
