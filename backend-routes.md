@@ -8,8 +8,9 @@
 
 ### `users`
 
-* `GET /api/users` - returns the user information of displayed chirps and for the User Search feature
-* `POST /api/users` - sign up
+* `GET /api/users` - display users
+* `GET /api/users/:id` - show user
+* `POST /api/users` - create user
 
 ### `session`
 
@@ -26,14 +27,12 @@
 
 ### `reservations`
 
-* `GET /api/reservations/:id` - view reservation
 * `POST /api/reservations` - create reservation
 * `PATCH /api/reservations/:id` - edit reservation
 * `DELETE /api/reservations/:id` - delete reservation
 
 ### `reviews`
 
-* `GET /api/reviews` - display reviews
 * `POST /api/reviews` - create review
 * `PATCH /api/reviews/:id` - edit review
 * `DELETE /api/reviews/:id` - delete review
