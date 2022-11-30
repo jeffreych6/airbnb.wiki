@@ -27,12 +27,13 @@
 
 ### `reservations`
 
-* `POST /api/reservations` - create reservation
-* `PATCH /api/reservations/:id` - edit reservation
-* `DELETE /api/reservations/:id` - delete reservation
+* `POST /api/reservations` - create reservation for a listing
+* `PATCH /api/reservations/:id` - edit reservation for a listing
+* `DELETE /api/reservations/:id` - delete reservation for a listing
 
 ### `reviews`
 
+* `GET /api/listings/:listing_id/reviews` - display reviews for listing
 * `POST /api/reviews` - create review
 * `PATCH /api/reviews/:id` - edit review
 * `DELETE /api/reviews/:id` - delete review
