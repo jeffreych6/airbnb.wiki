@@ -16,13 +16,13 @@
     listings: {
       1: {
         id: 1,
-        author_id: 1,
+        authorId: 1,
         title: "Cottage with Pond Views",
         description: "1 bedroom, 1.5 baths, and a covered porch complete with waterfront views"
       },
       2: {
         id: 2,
-        author_id: 1,
+        authorId: 1,
         title: "Architectural Wonder in the Woods",
         description: "Enjoy a weekend or a few days eco-friendly retreat in an architectural, geometric masterpiece"
       },
@@ -30,17 +30,17 @@
     reservations: {
       1: {
         id: 1,
-        guest_id: 2,
-        listing_id: 1,
-        starting_date: 2023-05-04,
-        ending_date: 2023-05-07
+        guestId: 2,
+        listingId: 1,
+        startingDate: 2023-05-04,
+        endingDate: 2023-05-07
       },
     },
     reviews: {
       1: {
         id: 1,
-        guest_id: 2,
-        listing_id: 1,
+        guestId: 2,
+        listingId: 1,
         rating: 5,
         review: "Jeffrey was excellent to work with and very responsive. Beautiful and unique house!"
       },
