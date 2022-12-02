@@ -12,6 +12,10 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
+* has_many `listings`
+* has_many `reservations`
+* has_many `reviews`
+
 ### **`listings`**
 
 | column name | data type | details                        |
@@ -22,6 +26,11 @@
 | `description` | text      | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
+
+* `author_id` references `users`
+* belongs_to `user`
+* has_many `reservations`
+* has_many `reviews`
 
 ### **`reservations`**
 
@@ -35,6 +44,11 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
+* `guest_id` references `users`
+* `listing_id` references `listings`
+* belongs_to `user`
+* belongs_to `listing`
+
 ### **`reviews`**
 
 | column name | data type | details                        |
@@ -46,3 +60,8 @@
 | `review`      | text      | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
+
+* `guest_id` references `users`
+* `listing_id` references `listings`
+* belongs_to `user`
+* belongs_to `listing`
