@@ -1,8 +1,8 @@
-Welcome to the airbnb wiki!
+Welcome to the rarebnb wiki!
 
-# AirBnB Design Documents
+# RareBnB Design Documents
 
-[AirBnB Live]() 
+[RareBnB Live]() 
 
 + [MVP List](mvp-list)
 + [Schema](schema)
