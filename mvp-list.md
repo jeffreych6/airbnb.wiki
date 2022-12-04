@@ -1,4 +1,4 @@
-AirBnB clone is an online marketplace focused on short-term homestays and experiences, perfect for vacations!
+RareBnB is an online marketplace focused on extremely popular, short-term homestays and experiences, perfect for vacations!
 
 ### 1. Hosting on Render
 
